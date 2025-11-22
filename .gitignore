@@ -1,0 +1,16 @@
+# Ignore Virtual Environment
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Ignore DS_Store (Mac)
+.DS_Store
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore large outputs or logs
+outputs_hybrid.jsonl
+*.log

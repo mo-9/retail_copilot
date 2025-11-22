@@ -1,0 +1,7 @@
+langgraph
+dspy
+python-dotenv
+pydantic
+langchain
+pandas
+numpy
